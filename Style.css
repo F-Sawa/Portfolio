@@ -1,0 +1,278 @@
+/*COLORS
+Amarillo Punk: #FED700 - 254, 215, 0, 1
+Morado Metal: #7A2F83 - 122, 47, 131, 1
+Snow White: #F4F6FA - 15, 19, 25, 1
+Black Shadow #0F1319 - 244, 246, 250, 1
+
+FONTS
+
+.montserrat-<uniquifier> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.montserrat-alternates-thin {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.montserrat-alternates-extralight {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.montserrat-alternates-light {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.montserrat-alternates-regular {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.montserrat-alternates-medium {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.montserrat-alternates-semibold {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.montserrat-alternates-bold {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.montserrat-alternates-extrabold {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.montserrat-alternates-black {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.montserrat-alternates-thin-italic {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.montserrat-alternates-extralight-italic {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.montserrat-alternates-light-italic {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.montserrat-alternates-regular-italic {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.montserrat-alternates-medium-italic {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.montserrat-alternates-semibold-italic {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.montserrat-alternates-bold-italic {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.montserrat-alternates-extrabold-italic {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.montserrat-alternates-black-italic {
+  font-family: "Montserrat Alternates", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+*/
+
+
+
+body{
+    background-color:#0F1319 ;
+    background-size: cover;
+    font-family: "Montserrat Alternates", sans-serif;
+}
+
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav li {
+  margin-right: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: #FED700;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+header {
+  color: #FED700;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Montserrat", sans-serif;
+}
+
+.contenedor {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Divide la pantalla en dos columnas iguales */
+  grid-template-rows: 1fr; /* Una sola fila en el contenedor principal */
+  width: 100vw; /* Asegura que el contenedor ocupe todo el ancho de la ventana */
+  height: auto; /* Asegura que el contenedor ocupe toda la altura de la ventana */
+  text-align: center;
+  position: fixed;
+}
+
+.columna-derecha {
+
+  grid-column: 2 / 3; /* Ubica esta columna en la primera celda de la columna 1 */
+  grid-row: 1 / 2; /* La ubica en la primera fila */
+  width: 40vw;
+  float: right;
+  
+
+}
+.columna-izquierda {
+  display: grid;
+  grid-template-columns: 1fr; /* Divide esta sección en una columna (para el layout interno) */
+  grid-template-rows: 1fr 1fr; /* Divide en dos filas horizontales */
+  grid-column: 1 / 2; /* Ubica esta sección en la segunda celda de la columna 2 */
+  grid-row: 1 / 2; /* La ubica en la primera fila */
+  float: left;
+}
+
+.parte-superior-izquierda {
+margin-top: 2vb;
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  text-align: centerle;
+}
+
+/*.parte-inferior-izquierda {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+
+  width: 68vw;
+  text-align: center;
+  
+}*/
+
+.box {
+  width: 500px;
+  height: 500px;
+  position: relative;
+float: right;
+margin-right: 2vb;
+margin-top: 2vb;
+}
+
+.text{
+    position: relative;
+    width: 40%;
+    text-align:center;
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color:#FED700;
+    font-size: 48pt;
+    margin-left: 10%;
+}
+
+#desc{
+    color:#F4F6FA;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-size: 18px;
+    position: relative;
+    text-align:center;
+    margin-left: 10%;
+    margin-bottom:30%;
+}
+
+.footer-row{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 0;
+      color:#FED700;
+    font-family: "Montserrat Alternates", sans-serif;
+        font-style: normal;
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+.uxui{
+    margin-bottom: 20px;
+    font-weight: 500;
+    padding: 10px;
+    display: inline-block;
+}
+
+.web{
+    margin-bottom: 10px;
+    font-weight: 500;
+    padding: 10px;
+    display: inline-block;
+}
+
+.Od{
+    margin-bottom: 20px;
+    font-weight: 500;
+    padding: 10px;
+    display: inline-block;
+}
